@@ -209,7 +209,6 @@
 
     wrapper.innerHTML = `
       <div class="sw-content">
-        <p class="sw-kicker">Still Waters</p>
         <p class="sw-verse">"${verseText}"</p>
         <p class="sw-ref">${devotional.reference} (${versionLabel})</p>
 
