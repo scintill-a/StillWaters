@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Still Waters</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="hero">
+        <h1>Still Waters</h1>
+        <p>Quiet your feed. Center your heart.</p>
+      </header>
+
+      <section class="group">
+        <h2>Enable On</h2>
+        <label><input type="checkbox" data-site="facebook" /> Facebook</label>
+      </section>
+
+      <section class="group">
+        <h2>Bible Version</h2>
+        <label class="version-row" for="bible-version">
+          <span>Version</span>
+          <select id="bible-version">
+            <option value="esv">ESV</option>
+            <option value="niv">NIV</option>
+          </select>
+        </label>
+      </section>
+
+      <p class="hint">Refresh open tabs after changing settings.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
