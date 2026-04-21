@@ -15,13 +15,53 @@
     return new Date().toISOString().slice(0, 10);
   }
 
-  function hashString(value) {
-    let hash = 0;
-    for (let i = 0; i < value.length; i += 1) {
-      hash = (hash << 5) - hash + value.charCodeAt(i);
-      hash |= 0;
+  function parseRgb(value) {
+    if (!value || value === "transparent") {
+      return null;
     }
-    return Math.abs(hash);
+
+    const match = value.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
+    if (!match) {
+      return null;
+    }
+
+    return {
+      r: Number(match[1]),
+      g: Number(match[2]),
+      b: Number(match[3])
+    };
+  }
+
+  function getBasePageColor() {
+    const bodyBg = parseRgb(getComputedStyle(document.body).backgroundColor);
+    const rootBg = parseRgb(getComputedStyle(document.documentElement).backgroundColor);
+    return bodyBg || rootBg || { r: 240, g: 243, b: 247 };
+  }
+
+  function createAdaptiveTheme() {
+    const base = getBasePageColor();
+    const luminance = (0.2126 * base.r + 0.7152 * base.g + 0.0722 * base.b) / 255;
+    const darkPage = luminance < 0.5;
+
+    if (darkPage) {
+      return {
+        panelBg: "rgba(17, 22, 28, 0.78)",
+        panelBorder: "rgba(255, 255, 255, 0.14)",
+        text: "#eaf2f8",
+        muted: "#b7c8d6",
+        accent: "#8ed4ff",
+        tint: `rgba(${base.r}, ${base.g}, ${base.b}, 0.24)`
+      };
+    }
+
+    return {
+      panelBg: "rgba(255, 255, 255, 0.74)",
+      panelBorder: "rgba(16, 32, 48, 0.12)",
+      text: "#152432",
+      muted: "#526376",
+      accent: "#2e6f99",
+      tint: `rgba(${base.r}, ${base.g}, ${base.b}, 0.14)`
+    };
   }
 
   function defaultSettings() {
@@ -159,45 +199,40 @@
     wrapper.id = makeOverlayId(siteKey);
     wrapper.setAttribute(`data-${SW_NS}-overlay`, siteKey);
 
-    wrapper.innerHTML = `
-      <header class="sw-header">
-        <h1 class="sw-brand">Still Waters</h1>
-        <p class="sw-sub">Your feed is paused. Breathe, reflect, and pray.</p>
-      </header>
-      <div class="sw-content">
-        <article class="sw-card">
-          <h3>Daily Verse</h3>
-          <p class="sw-verse">"${verseText}"</p>
-          <p class="sw-ref">${devotional.reference} (${versionLabel})</p>
-        </article>
+    const theme = createAdaptiveTheme();
+    wrapper.style.setProperty("--sw-panel-bg", theme.panelBg);
+    wrapper.style.setProperty("--sw-panel-border", theme.panelBorder);
+    wrapper.style.setProperty("--sw-text", theme.text);
+    wrapper.style.setProperty("--sw-muted", theme.muted);
+    wrapper.style.setProperty("--sw-accent", theme.accent);
+    wrapper.style.setProperty("--sw-tint", theme.tint);
 
-        <article class="sw-card">
-          <details class="sw-details">
-            <summary>Show Reflection and Prayer</summary>
-            <div class="sw-details-content">
-              <div class="sw-block">
-                <h4>Devotional Reflection</h4>
-                <p class="sw-text">${devotional.reflection}</p>
-              </div>
-              <div class="sw-block">
-                <h4>Devotional Prayer</h4>
-                <p class="sw-text">${devotional.prayer}</p>
-              </div>
-              <div class="sw-field">
-                <label for="sw-user-reflection">Your Reflection (Today)</label>
-                <textarea id="sw-user-reflection" placeholder="Write what God is showing you today...">${notes.reflection}</textarea>
-              </div>
-              <div class="sw-field">
-                <label for="sw-user-prayer">Your Prayer (Today)</label>
-                <textarea id="sw-user-prayer" placeholder="Write your personal prayer...">${notes.prayer}</textarea>
-              </div>
-              <div class="sw-actions">
-                <button type="button" class="sw-btn" id="sw-save-notes">Save Today\'s Notes</button>
-                <span class="sw-status" id="sw-save-status"></span>
-              </div>
+    wrapper.innerHTML = `
+      <div class="sw-content">
+        <p class="sw-kicker">Still Waters</p>
+        <p class="sw-verse">"${verseText}"</p>
+        <p class="sw-ref">${devotional.reference} (${versionLabel})</p>
+
+        <details class="sw-details">
+          <summary>Reflection and Prayer</summary>
+          <div class="sw-details-content">
+            <p class="sw-text">${devotional.reflection}</p>
+            <p class="sw-text">${devotional.prayer}</p>
+
+            <div class="sw-field">
+              <label for="sw-user-reflection">Your Reflection</label>
+              <textarea id="sw-user-reflection" placeholder="Write a short reflection...">${notes.reflection}</textarea>
             </div>
-          </details>
-        </article>
+            <div class="sw-field">
+              <label for="sw-user-prayer">Your Prayer</label>
+              <textarea id="sw-user-prayer" placeholder="Write your prayer...">${notes.prayer}</textarea>
+            </div>
+            <div class="sw-actions">
+              <button type="button" class="sw-btn" id="sw-save-notes">Save</button>
+              <span class="sw-status" id="sw-save-status"></span>
+            </div>
+          </div>
+        </details>
       </div>
     `;
 
