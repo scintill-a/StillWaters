@@ -20,7 +20,7 @@ Since this extension is not yet available on the Chrome Web Store, you can insta
 
 4. **Load the Extension:**
    - Click the **Load unpacked** button that appears in the top left corner.
-   - Browse to the folder where you extracted the extension (select the `StillWaters` folder containing the `manifest.json` file) and click **Select Folder**.
+   - Browse to the folder where you extracted the extension (select the `Selah` folder containing the `manifest.json` file) and click **Select Folder**.
 
 5. **Pin the Icon (Optional):**
    - Click the puzzle piece icon in your Chrome toolbar.
