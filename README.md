@@ -32,3 +32,7 @@ Since this extension is not yet available on the Chrome Web Store, you can insta
 - **Read More:** Click on **Reflection & Prayer** to expand and read the full devotional content.
 - **Get a New Verse:** Click the small **>** arrow at the bottom right of the devotional to get a fresh verse for the day.
 - **Toggle the Feed:** If you need to access your normal Facebook feed, click the Selah icon in your Chrome toolbar and toggle off "Facebook Feed". Then, refresh the page.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
