@@ -1,122 +1,469 @@
-[
-  {
-    "id": "ps23_1",
-    "reference": "Psalm 23:1",
-    "verses": {
-      "esv": "The Lord is my shepherd; I shall not want.",
-      "niv": "The Lord is my shepherd, I lack nothing."
+{
+  "version": 2,
+  "devotionals": [
+    {
+      "id": "ps23_1-3",
+      "reference": "Psalm 23:1\u20133",
+      "theme": "peace",
+      "verse": "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name\u2019s sake.",
+      "reflection": "God is not rushing you. He leads you into trust, not panic. The still waters are always there — you just have to follow.",
+      "prayer": "Jesus, shepherd my heart today. Help me rest in Your care and not in the noise around me. Amen."
     },
-    "reflection": "Still waters remind us that God is not rushing us. He is leading us into trust, not panic.",
-    "prayer": "Jesus, shepherd my heart today. Help me rest in Your care and not in the noise around me. Amen."
-  },
-  {
-    "id": "isa26_3",
-    "reference": "Isaiah 26:3",
-    "verses": {
-      "esv": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you.",
-      "niv": "You will keep in perfect peace those whose minds are steadfast, because they trust in you."
+    {
+      "id": "isa26_3",
+      "reference": "Isaiah 26:3",
+      "theme": "peace",
+      "verse": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+      "reflection": "Peace comes when attention returns to God. What you focus on shapes who you become.",
+      "prayer": "Lord, steady my thoughts. Anchor me in Your peace when my mind drifts into worry. Amen."
     },
-    "reflection": "Peace comes when attention returns to God. Focus is spiritual formation.",
-    "prayer": "Lord, steady my thoughts. Anchor me in Your peace when my mind drifts into worry. Amen."
-  },
-  {
-    "id": "mat11_28",
-    "reference": "Matthew 11:28",
-    "verses": {
-      "esv": "Come to me, all who labor and are heavy laden, and I will give you rest.",
-      "niv": "Come to me, all you who are weary and burdened, and I will give you rest."
+    {
+      "id": "mat11_28-30",
+      "reference": "Matthew 11:28\u201330",
+      "theme": "peace",
+      "verse": "Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.",
+      "reflection": "Rest is not laziness — it is surrender. Christ receives the weight you cannot carry, and His yoke fits perfectly.",
+      "prayer": "Father, I bring You every burden today. Teach me to rest in Your presence and learn Your gentleness. Amen."
     },
-    "reflection": "Rest is not laziness; it is surrender. Christ receives the weight we cannot carry.",
-    "prayer": "Father, I bring You every burden today. Teach me to rest in Your presence. Amen."
-  },
-  {
-    "id": "phil4_6_7",
-    "reference": "Philippians 4:6-7",
-    "verses": {
-      "esv": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God.",
-      "niv": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God."
+    {
+      "id": "ps46_10",
+      "reference": "Psalm 46:10",
+      "theme": "peace",
+      "verse": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      "reflection": "Stillness is how we remember who rules when life feels chaotic. Be still — not passive, but attentive.",
+      "prayer": "Father, quiet my soul and deepen my awareness of Your sovereignty over everything. Amen."
     },
-    "reflection": "Prayer transforms pressure into peace by turning inward panic into upward trust.",
-    "prayer": "God, I hand You my anxieties. Guard my heart and mind with Your peace. Amen."
-  },
-  {
-    "id": "john15_5",
-    "reference": "John 15:5",
-    "verses": {
-      "esv": "Whoever abides in me and I in him, he it is that bears much fruit.",
-      "niv": "If you remain in me and I in you, you will bear much fruit."
+    {
+      "id": "ps91_1-2",
+      "reference": "Psalm 91:1\u20132",
+      "theme": "peace",
+      "verse": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust.",
+      "reflection": "The safest place in the universe is not a location — it is a relationship. Dwelling with God is your refuge.",
+      "prayer": "Lord, I choose to dwell in Your presence today. Be my refuge when fear tries to move me. Amen."
     },
-    "reflection": "Fruitfulness begins with abiding, not striving. Stay connected before you try to perform.",
-    "prayer": "Jesus, keep me close to You today. Let my life reflect Your love and truth. Amen."
-  },
-  {
-    "id": "rom12_2",
-    "reference": "Romans 12:2",
-    "verses": {
-      "esv": "Do not be conformed to this world, but be transformed by the renewal of your mind.",
-      "niv": "Do not conform to the pattern of this world, but be transformed by the renewing of your mind."
+    {
+      "id": "john14_27",
+      "reference": "John 14:27",
+      "theme": "peace",
+      "verse": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "reflection": "The peace Jesus offers is not the absence of trouble — it is His presence in the middle of it.",
+      "prayer": "Jesus, Your peace is not like the world's. Fill me with it now, especially where I feel troubled. Amen."
     },
-    "reflection": "We become what we repeatedly consume. Renewal starts with what we let shape us.",
-    "prayer": "Holy Spirit, renew my mind and make me discerning in what I watch and follow. Amen."
-  },
-  {
-    "id": "gal5_22_23",
-    "reference": "Galatians 5:22-23",
-    "verses": {
-      "esv": "The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control.",
-      "niv": "The fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control."
+    {
+      "id": "ps4_8",
+      "reference": "Psalm 4:8",
+      "theme": "peace",
+      "verse": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      "reflection": "You can sleep tonight because God does not. Your safety is not in your vigilance but in His faithfulness.",
+      "prayer": "Lord, give me restful sleep tonight. I trust that You watch over me when I cannot watch over myself. Amen."
     },
-    "reflection": "God grows character quietly. Still waters form deep roots.",
-    "prayer": "Lord, form Your fruit in me today, especially self-control and gentleness. Amen."
-  },
-  {
-    "id": "josh1_9",
-    "reference": "Joshua 1:9",
-    "verses": {
-      "esv": "Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
-      "niv": "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go."
+    {
+      "id": "phil4_6-7",
+      "reference": "Philippians 4:6\u20137",
+      "theme": "trust",
+      "verse": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+      "reflection": "Prayer transforms pressure into peace by turning inward panic into upward trust. Start with thanksgiving.",
+      "prayer": "God, I hand You my anxieties. Guard my heart and mind with Your peace that passes understanding. Amen."
     },
-    "reflection": "Courage is not the absence of fear but the presence of God in the middle of it.",
-    "prayer": "God, walk with me in every challenge today. Make me brave in faith. Amen."
-  },
-  {
-    "id": "ps46_10",
-    "reference": "Psalm 46:10",
-    "verses": {
-      "esv": "Be still, and know that I am God.",
-      "niv": "He says, \"Be still, and know that I am God.\""
+    {
+      "id": "prov3_5-6",
+      "reference": "Proverbs 3:5\u20136",
+      "theme": "trust",
+      "verse": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
+      "reflection": "Trust is obedience before clarity. You don't need to understand the whole map — just the next step.",
+      "prayer": "Lord, I trust You with what I cannot control or fully understand. Lead me clearly today. Amen."
     },
-    "reflection": "Stillness is how we remember who rules when life feels chaotic.",
-    "prayer": "Father, quiet my soul and deepen my awareness of Your sovereignty. Amen."
-  },
-  {
-    "id": "prov3_5_6",
-    "reference": "Proverbs 3:5-6",
-    "verses": {
-      "esv": "Trust in the Lord with all your heart, and do not lean on your own understanding.",
-      "niv": "Trust in the Lord with all your heart and lean not on your own understanding."
+    {
+      "id": "jer29_11",
+      "reference": "Jeremiah 29:11",
+      "theme": "trust",
+      "verse": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+      "reflection": "God's plans for you are not random. Even when you cannot see the blueprint, the Architect is working.",
+      "prayer": "Father, I rest in the truth that You have good plans for me, even when I can't see them. Amen."
     },
-    "reflection": "Trust is obedience before clarity.",
-    "prayer": "Lord, I trust You with what I cannot control or fully understand. Lead me clearly. Amen."
-  },
-  {
-    "id": "ps119_105",
-    "reference": "Psalm 119:105",
-    "verses": {
-      "esv": "Your word is a lamp to my feet and a light to my path.",
-      "niv": "Your word is a lamp for my feet, a light on my path."
+    {
+      "id": "rom8_28",
+      "reference": "Romans 8:28",
+      "theme": "trust",
+      "verse": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+      "reflection": "\"All things\" includes the confusing, painful, and seemingly pointless. God wastes nothing.",
+      "prayer": "God, help me trust that You are weaving together even the hard things for my good and Your glory. Amen."
     },
-    "reflection": "God gives enough light for the next faithful step.",
-    "prayer": "Scripture-giving God, light my next step and keep me faithful in small choices. Amen."
-  },
-  {
-    "id": "heb12_1_2",
-    "reference": "Hebrews 12:1-2",
-    "verses": {
-      "esv": "Let us run with endurance the race that is set before us, looking to Jesus.",
-      "niv": "Let us run with perseverance the race marked out for us, fixing our eyes on Jesus."
+    {
+      "id": "heb11_1",
+      "reference": "Hebrews 11:1",
+      "theme": "trust",
+      "verse": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+      "reflection": "Faith is not a feeling — it is a settled confidence that God will do what He said, even when the evidence is invisible.",
+      "prayer": "Lord, strengthen my faith where doubt tries to creep in. I choose to trust what I cannot yet see. Amen."
     },
-    "reflection": "Distraction weakens endurance. Fixing our eyes on Jesus strengthens focus.",
-    "prayer": "Jesus, fix my attention on You and help me run with endurance today. Amen."
-  }
-]
+    {
+      "id": "ps37_4-5",
+      "reference": "Psalm 37:4\u20135",
+      "theme": "trust",
+      "verse": "Delight thyself also in the LORD: and he shall give thee the desires of thine heart. Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+      "reflection": "When you delight in God, He reshapes your desires until they mirror His. Then He gives them to you.",
+      "prayer": "Father, teach me to delight in You first. Shape my desires so they align with Your heart. Amen."
+    },
+    {
+      "id": "isa41_10",
+      "reference": "Isaiah 41:10",
+      "theme": "strength",
+      "verse": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+      "reflection": "Three promises in one verse: strength, help, and an upholding hand. God's response to your fear is His presence.",
+      "prayer": "God, I receive Your strength today. Uphold me with Your righteous right hand in every challenge. Amen."
+    },
+    {
+      "id": "josh1_9",
+      "reference": "Joshua 1:9",
+      "theme": "strength",
+      "verse": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "reflection": "Courage is not the absence of fear — it is the presence of God in the middle of it.",
+      "prayer": "God, walk with me in every challenge today. Make me brave in faith, not in my own strength. Amen."
+    },
+    {
+      "id": "isa40_31",
+      "reference": "Isaiah 40:31",
+      "theme": "strength",
+      "verse": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+      "reflection": "Renewed strength comes from waiting, not striving. Eagles soar because they ride the wind, not fight it.",
+      "prayer": "Lord, renew my strength as I wait on You. Teach me to soar on Your wind, not exhaust myself in my own effort. Amen."
+    },
+    {
+      "id": "2tim1_7",
+      "reference": "2 Timothy 1:7",
+      "theme": "strength",
+      "verse": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+      "reflection": "Fear is not from God. You carry a Spirit of power, love, and a sound mind — step forward in it.",
+      "prayer": "Holy Spirit, replace my fear with Your power, my anxiety with Your love, and my chaos with Your sound mind. Amen."
+    },
+    {
+      "id": "phil4_13",
+      "reference": "Philippians 4:13",
+      "theme": "strength",
+      "verse": "I can do all things through Christ which strengtheneth me.",
+      "reflection": "This verse is not about personal ambition — it is about contentment. In every circumstance, Christ's strength is enough.",
+      "prayer": "Jesus, I lean on Your strength today — in plenty and in want, in ease and in hardship. You are enough. Amen."
+    },
+    {
+      "id": "deut31_6",
+      "reference": "Deuteronomy 31:6",
+      "theme": "strength",
+      "verse": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+      "reflection": "God does not send you ahead and catch up later. He goes with you. Right now. Into whatever you face today.",
+      "prayer": "Father, thank You for never leaving me. Give me courage because You are already where I'm going. Amen."
+    },
+    {
+      "id": "ps27_1",
+      "reference": "Psalm 27:1",
+      "theme": "strength",
+      "verse": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "reflection": "When God is your light, darkness loses its power. When God is your strength, threats lose their leverage.",
+      "prayer": "Lord, You are my light and my strength. I refuse to be afraid because You are on my side. Amen."
+    },
+    {
+      "id": "john15_5",
+      "reference": "John 15:5",
+      "theme": "identity",
+      "verse": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
+      "reflection": "Fruitfulness begins with abiding, not striving. Stay connected before you try to perform.",
+      "prayer": "Jesus, keep me close to You today. Let my life reflect Your love and truth naturally. Amen."
+    },
+    {
+      "id": "eph2_10",
+      "reference": "Ephesians 2:10",
+      "theme": "identity",
+      "verse": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.",
+      "reflection": "You are not an accident. You are God's workmanship — crafted with intention and prepared for purpose.",
+      "prayer": "Father, remind me today that I am Your masterpiece. Help me walk in the good works You prepared for me. Amen."
+    },
+    {
+      "id": "1pet2_9",
+      "reference": "1 Peter 2:9",
+      "theme": "identity",
+      "verse": "But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light.",
+      "reflection": "You are chosen, royal, holy, and set apart. Your identity is settled — now live from it, not for it.",
+      "prayer": "God, let my life declare Your praises today. Thank You for calling me out of darkness into Your marvellous light. Amen."
+    },
+    {
+      "id": "2cor5_17",
+      "reference": "2 Corinthians 5:17",
+      "theme": "identity",
+      "verse": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+      "reflection": "In Christ, you are not an improved version of your old self. You are entirely new. Live from the new, not the old.",
+      "prayer": "Jesus, thank You for making me new. Help me live today from my new identity, not my old patterns. Amen."
+    },
+    {
+      "id": "jer1_5",
+      "reference": "Jeremiah 1:5",
+      "theme": "identity",
+      "verse": "Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.",
+      "reflection": "God knew you before biology did. Your purpose was established before your first breath.",
+      "prayer": "Lord, You knew me before I knew myself. Help me live today in the purpose You set apart for me. Amen."
+    },
+    {
+      "id": "gal2_20",
+      "reference": "Galatians 2:20",
+      "theme": "identity",
+      "verse": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+      "reflection": "Your old life is crucified. The life you now live is Christ living through you. That changes everything.",
+      "prayer": "Jesus, live through me today. I decrease so that You increase in every conversation and decision. Amen."
+    },
+    {
+      "id": "rom12_2",
+      "reference": "Romans 12:2",
+      "theme": "renewal",
+      "verse": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.",
+      "reflection": "You become what you repeatedly consume. Renewal starts with what you let shape your thinking.",
+      "prayer": "Holy Spirit, renew my mind today. Make me discerning about what I watch, read, and follow. Amen."
+    },
+    {
+      "id": "lam3_22-23",
+      "reference": "Lamentations 3:22\u201323",
+      "theme": "renewal",
+      "verse": "It is of the LORD\u2019s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+      "reflection": "Yesterday's failures don't define today's possibilities. God's mercies have a daily reset button.",
+      "prayer": "Lord, thank You for new mercies this morning. I leave yesterday behind and step into Your fresh compassion. Amen."
+    },
+    {
+      "id": "2cor4_16-17",
+      "reference": "2 Corinthians 4:16\u201317",
+      "theme": "renewal",
+      "verse": "For which cause we faint not; but though our outward man perish, yet the inward man is renewed day by day. For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory.",
+      "reflection": "Your inner self is being renewed right now — even when life is hard. The weight of glory is being formed.",
+      "prayer": "Father, renew me from the inside out. Help me see today's struggles as preparation for eternal glory. Amen."
+    },
+    {
+      "id": "ezek36_26",
+      "reference": "Ezekiel 36:26",
+      "theme": "renewal",
+      "verse": "A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.",
+      "reflection": "God doesn't just repair hearts — He replaces them. A heart of stone cannot soften itself; only God can make the swap.",
+      "prayer": "God, remove every hardened place in my heart. Give me a soft, responsive heart that feels what You feel. Amen."
+    },
+    {
+      "id": "col3_1-2",
+      "reference": "Colossians 3:1\u20132",
+      "theme": "renewal",
+      "verse": "If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God. Set your affection on things above, not on things on the earth.",
+      "reflection": "Setting your mind on things above is not escapism — it is re-calibration. Heavenly focus produces earthly fruit.",
+      "prayer": "Jesus, lift my gaze above the noise today. Help me set my affections on what is eternal and true. Amen."
+    },
+    {
+      "id": "1cor13_4-7",
+      "reference": "1 Corinthians 13:4\u20137",
+      "theme": "love",
+      "verse": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; rejoiceth not in iniquity, but rejoiceth in the truth; beareth all things, believeth all things, hopeth all things, endureth all things.",
+      "reflection": "Replace the word 'charity' with your name. Where it fits, thank God. Where it doesn't, ask Him for growth.",
+      "prayer": "Father, form this kind of love in me. Make me patient, kind, and slow to anger in every relationship today. Amen."
+    },
+    {
+      "id": "john3_16",
+      "reference": "John 3:16",
+      "theme": "love",
+      "verse": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+      "reflection": "The most familiar verse in the Bible is still the most profound. God's love is not a feeling — it is a giving.",
+      "prayer": "God, thank You for giving Your Son for me. Let the weight of that love transform how I live and love others. Amen."
+    },
+    {
+      "id": "rom8_38-39",
+      "reference": "Romans 8:38\u201339",
+      "theme": "love",
+      "verse": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.",
+      "reflection": "Nothing in the universe can separate you from God's love. Not your failures, not your fears, not your future. Nothing.",
+      "prayer": "Lord, anchor me in Your inseparable love today. No matter what comes, I am held by You. Amen."
+    },
+    {
+      "id": "1john4_19",
+      "reference": "1 John 4:19",
+      "theme": "love",
+      "verse": "We love him, because he first loved us.",
+      "reflection": "You don't generate love from willpower. You love because you have been loved. Receive it first, then give it.",
+      "prayer": "Father, fill me with the awareness of Your love so I can overflow it to others naturally. Amen."
+    },
+    {
+      "id": "col3_12-14",
+      "reference": "Colossians 3:12\u201314",
+      "theme": "love",
+      "verse": "Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering; forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye. And above all these things put on charity, which is the bond of perfectness.",
+      "reflection": "Love is not one virtue among many — it is the garment that holds all the others together. Put it on first.",
+      "prayer": "God, clothe me in mercy, kindness, and patience today. And over it all, wrap me in love. Amen."
+    },
+    {
+      "id": "gal5_22-23",
+      "reference": "Galatians 5:22\u201323",
+      "theme": "wisdom",
+      "verse": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance: against such there is no law.",
+      "reflection": "The fruit of the Spirit is not forced production — it is natural growth from abiding in Christ. Stay connected to the vine.",
+      "prayer": "Holy Spirit, grow Your fruit in me today. Especially where I need patience, gentleness, and temperance. Amen."
+    },
+    {
+      "id": "ps119_105",
+      "reference": "Psalm 119:105",
+      "theme": "wisdom",
+      "verse": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "reflection": "God gives enough light for the next faithful step — not a floodlight for the whole road. Walk by that lamp.",
+      "prayer": "Scripture-giving God, light my next step and keep me faithful in small choices today. Amen."
+    },
+    {
+      "id": "james1_5",
+      "reference": "James 1:5",
+      "theme": "wisdom",
+      "verse": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+      "reflection": "God doesn't shame you for not knowing. He gives wisdom liberally — you just have to ask.",
+      "prayer": "Father, I need wisdom today. I ask boldly because You promised to give it without reproach. Amen."
+    },
+    {
+      "id": "prov2_6",
+      "reference": "Proverbs 2:6",
+      "theme": "wisdom",
+      "verse": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+      "reflection": "Wisdom is not earned by experience alone — it is given by God. Seek His mouth, not just life's lessons.",
+      "prayer": "Lord, give me wisdom that comes from You, not just from my own experience. I want Your understanding. Amen."
+    },
+    {
+      "id": "john16_13",
+      "reference": "John 16:13",
+      "theme": "wisdom",
+      "verse": "Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.",
+      "reflection": "The Holy Spirit is your guide into truth — not your own intellect alone. Listen for His voice today.",
+      "prayer": "Spirit of truth, guide me today. Speak clearly and help me discern Your voice from the noise. Amen."
+    },
+    {
+      "id": "ps100_1-3",
+      "reference": "Psalm 100:1\u20133",
+      "theme": "gratitude",
+      "verse": "Make a joyful noise unto the LORD, all ye lands. Serve the LORD with gladness: come before his presence with singing. Know ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.",
+      "reflection": "Joy is not a mood — it is a shout. Worship is not a Sunday activity — it is a daily posture.",
+      "prayer": "Lord, I come before You with joy today. You made me, I am Yours, and I am grateful. Amen."
+    },
+    {
+      "id": "ps103_1-3",
+      "reference": "Psalm 103:1\u20133",
+      "theme": "gratitude",
+      "verse": "Bless the LORD, O my soul: and all that is within me, bless his holy name. Bless the LORD, O my soul, and forget not all his benefits: who forgiveth all thine iniquities; who healeth all thy diseases.",
+      "reflection": "Your soul needs to be reminded to praise. List God's benefits before listing your problems.",
+      "prayer": "Lord, I bless Your name. I will not forget Your benefits — forgiveness, healing, and steadfast love. Amen."
+    },
+    {
+      "id": "1thes5_16-18",
+      "reference": "1 Thessalonians 5:16\u201318",
+      "theme": "gratitude",
+      "verse": "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+      "reflection": "God's will for you includes three things you can do right now: rejoice, pray, and give thanks.",
+      "prayer": "Father, I choose to rejoice, pray, and give thanks right now — in every circumstance, not just the easy ones. Amen."
+    },
+    {
+      "id": "ps136_1",
+      "reference": "Psalm 136:1",
+      "theme": "gratitude",
+      "verse": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever.",
+      "reflection": "God's mercy is not seasonal. It endures — past your failures, through your doubts, beyond your lifetime. Forever.",
+      "prayer": "Lord, Your mercy endures forever. Help me anchor my gratitude in that unchanging truth today. Amen."
+    },
+    {
+      "id": "heb12_1-2",
+      "reference": "Hebrews 12:1\u20132",
+      "theme": "perseverance",
+      "verse": "Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, looking unto Jesus the author and finisher of our faith.",
+      "reflection": "Distraction weakens endurance. Fixing your eyes on Jesus strengthens focus for the race ahead.",
+      "prayer": "Jesus, help me lay aside what hinders me. Fix my eyes on You as I run today's race. Amen."
+    },
+    {
+      "id": "james1_2-4",
+      "reference": "James 1:2\u20134",
+      "theme": "perseverance",
+      "verse": "My brethren, count it all joy when ye fall into divers temptations; knowing this, that the trying of your faith worketh patience. But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.",
+      "reflection": "Trials are not interruptions to God's plan — they are ingredients in it. Patience is producing something in you.",
+      "prayer": "Lord, give me the grace to count trials as joy, knowing that You are completing something in me. Amen."
+    },
+    {
+      "id": "rom5_3-5",
+      "reference": "Romans 5:3\u20135",
+      "theme": "perseverance",
+      "verse": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; and patience, experience; and experience, hope: and hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
+      "reflection": "Tribulation \u2192 patience \u2192 experience \u2192 hope. It is a chain, and every link is forged by God's love poured into your heart.",
+      "prayer": "God, help me see tribulation as the beginning of a chain that ends in unshakable hope. Amen."
+    },
+    {
+      "id": "ps34_1",
+      "reference": "Psalm 34:1",
+      "theme": "gratitude",
+      "verse": "I will bless the LORD at all times: his praise shall continually be in my mouth.",
+      "reflection": "\"At all times\" — not just when things go well. Praise in the valley is more powerful than praise on the mountain.",
+      "prayer": "Lord, I choose to praise You right now, regardless of my circumstances. Your praise will be on my lips. Amen."
+    },
+    {
+      "id": "mat6_33",
+      "reference": "Matthew 6:33",
+      "theme": "trust",
+      "verse": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
+      "reflection": "When you seek God first, everything else finds its proper place. Priority determines provision.",
+      "prayer": "Father, I seek Your kingdom first today. I trust that everything I need will follow. Amen."
+    },
+    {
+      "id": "ps139_13-14",
+      "reference": "Psalm 139:13\u201314",
+      "theme": "identity",
+      "verse": "For thou hast possessed my reins: thou hast covered me in my mother\u2019s womb. I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+      "reflection": "You are not mass-produced — you are fearfully and wonderfully made by God. Every detail of your being was intentional.",
+      "prayer": "God, I praise You because I am fearfully and wonderfully made. Help me believe that fully today. Amen."
+    },
+    {
+      "id": "mic6_8",
+      "reference": "Micah 6:8",
+      "theme": "wisdom",
+      "verse": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+      "reflection": "The requirements are clear: justice, mercy, humility. Not a complex theology — a simple obedience.",
+      "prayer": "Lord, help me do justly, love mercy, and walk humbly with You today. Keep it simple and faithful. Amen."
+    },
+    {
+      "id": "mat5_14-16",
+      "reference": "Matthew 5:14\u201316",
+      "theme": "identity",
+      "verse": "Ye are the light of the world. A city that is set on an hill cannot be hid. Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+      "reflection": "You are already the light — you don't need to become it. Just stop hiding it. Let it shine.",
+      "prayer": "Jesus, help me shine today. Not for my glory, but so others see Your goodness through me. Amen."
+    },
+    {
+      "id": "ps62_1-2",
+      "reference": "Psalm 62:1\u20132",
+      "theme": "peace",
+      "verse": "Truly my soul waiteth upon God: from him cometh my salvation. He only is my rock and my salvation; he is my defence; I shall not be greatly moved.",
+      "reflection": "Your soul finds rest not in answers, but in God Himself. He is both the destination and the peace along the way.",
+      "prayer": "God, You are my rock and my defence. My soul waits upon You alone today. I shall not be moved. Amen."
+    },
+    {
+      "id": "rom15_13",
+      "reference": "Romans 15:13",
+      "theme": "trust",
+      "verse": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
+      "reflection": "Hope is not wishful thinking — it is an overflow. As you trust God, joy and peace fill up until hope spills over.",
+      "prayer": "God of hope, fill me with joy and peace as I trust You today. Let hope overflow from me to others. Amen."
+    },
+    {
+      "id": "ps16_11",
+      "reference": "Psalm 16:11",
+      "theme": "gratitude",
+      "verse": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.",
+      "reflection": "The path of life is not a destination — it is the journey of walking with God. Joy is found in His presence, not His presents.",
+      "prayer": "Lord, show me the path of life today. Fill me with joy as I walk in Your presence. Amen."
+    },
+    {
+      "id": "isa55_8-9",
+      "reference": "Isaiah 55:8\u20139",
+      "theme": "trust",
+      "verse": "For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.",
+      "reflection": "When God's plan doesn't make sense to you, remember: His thoughts are infinitely higher. Trust the altitude difference.",
+      "prayer": "Lord, I accept that Your ways are higher than mine. Help me trust what I cannot understand. Amen."
+    },
+    {
+      "id": "ps145_18",
+      "reference": "Psalm 145:18",
+      "theme": "peace",
+      "verse": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth.",
+      "reflection": "God is not distant — He is nigh. You don't need to earn His proximity. Just call on Him in truth.",
+      "prayer": "Lord, thank You for being near when I call. I come to You honestly and openly right now. Amen."
+    }
+  ]
+}

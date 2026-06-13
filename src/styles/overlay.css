@@ -1,152 +1,297 @@
-.sw-replacement {
-  margin: 18px auto;
-  max-width: 760px;
-  border-radius: 14px;
-  border: 1px solid var(--sw-panel-border, rgba(16, 32, 48, 0.12));
-  background: linear-gradient(var(--sw-panel-bg, rgba(255, 255, 255, 0.74)), var(--sw-panel-bg, rgba(255, 255, 255, 0.74))), var(--sw-tint, transparent);
-  backdrop-filter: blur(12px) saturate(120%);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  color: var(--sw-text, #152432);
+@keyframes selahSlideIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes selahFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.selah-overlay {
+  margin: 28px auto;
+  max-width: 620px;
+  border-radius: 20px;
   overflow: hidden;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 500ms ease, transform 500ms ease;
 }
 
-.sw-content {
-  padding: 16px;
-  display: grid;
-  gap: 8px;
+.selah-overlay.selah-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-.sw-kicker {
-  margin: 0;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.9px;
-  color: var(--sw-muted, #526376);
-  font-weight: 600;
+.selah-light {
+  background: linear-gradient(155deg, #faf7f2 0%, #f5f0e8 50%, #efe9de 100%);
+  border: 1px solid rgba(180, 160, 130, 0.25);
+  box-shadow: 0 1px 3px rgba(120, 100, 70, 0.06), 0 8px 32px rgba(120, 100, 70, 0.10);
+  color: #3d3328;
 }
 
-.sw-verse {
-  font-size: 22px;
-  line-height: 1.45;
-  margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+.selah-dark {
+  background: linear-gradient(155deg, #1e1c18 0%, #252219 50%, #2a261e 100%);
+  border: 1px solid rgba(200, 180, 140, 0.12);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15), 0 8px 32px rgba(0, 0, 0, 0.25);
+  color: #e8e0d0;
 }
 
-.sw-ref {
-  margin: 0;
-  color: var(--sw-muted, #526376);
-  font-weight: 500;
-  font-size: 13px;
+.selah-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 36px 28px;
 }
 
-.sw-details {
-  margin-top: 2px;
-  border-top: 1px solid var(--sw-panel-border, rgba(16, 32, 48, 0.12));
-  padding-top: 8px;
-}
-
-.sw-details summary {
+.selah-arrow {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
   cursor: pointer;
-  font-weight: 600;
-  color: var(--sw-accent, #2e6f99);
-  font-size: 14px;
-  list-style: none;
+  transition: background 200ms ease, transform 120ms ease, opacity 200ms ease;
 }
 
-.sw-details summary::-webkit-details-marker {
+.selah-light .selah-arrow {
+  background: rgba(160, 140, 100, 0.08);
+  color: #a09070;
+}
+
+.selah-light .selah-arrow:hover {
+  background: rgba(160, 140, 100, 0.18);
+  color: #6b5d42;
+  transform: scale(1.1);
+}
+
+.selah-dark .selah-arrow {
+  background: rgba(200, 180, 140, 0.06);
+  color: #908068;
+}
+
+.selah-dark .selah-arrow:hover {
+  background: rgba(200, 180, 140, 0.15);
+  color: #d0c0a0;
+  transform: scale(1.1);
+}
+
+.selah-arrow:active {
+  transform: scale(0.92);
+}
+
+.selah-arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+  transform: none;
+}
+
+.selah-arrow svg {
+  display: block;
+}
+
+.selah-body {
+  flex: 1;
+  min-width: 0;
+  transition: opacity 250ms ease, transform 250ms ease;
+}
+
+.selah-body.selah-transitioning {
+  opacity: 0;
+  transform: translateX(8px);
+}
+
+.selah-body.selah-entering {
+  animation: selahFadeIn 400ms ease forwards;
+}
+
+.selah-verse {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.selah-verse-text {
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.6;
+  margin: 0;
+  letter-spacing: 0.2px;
+}
+
+.selah-light .selah-verse-text {
+  color: #2c2418;
+}
+
+.selah-dark .selah-verse-text {
+  color: #ede5d5;
+}
+
+.selah-ref-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 14px 0 0;
+}
+
+.selah-ref {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.selah-light .selah-ref {
+  color: #8a7a5e;
+}
+
+.selah-dark .selah-ref {
+  color: #b0a080;
+}
+
+.selah-ref-version {
+  font-weight: 400;
+  opacity: 0.7;
+  margin-left: 2px;
+}
+
+.selah-details {
+  position: relative;
+  margin-top: 20px;
+  padding-top: 16px;
+}
+
+.selah-light .selah-details {
+  border-top: 1px solid rgba(160, 140, 100, 0.18);
+}
+
+.selah-dark .selah-details {
+  border-top: 1px solid rgba(200, 180, 140, 0.10);
+}
+
+.selah-summary {
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  list-style: none;
+  user-select: none;
+  -webkit-user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 200ms ease;
+}
+
+.selah-summary::-webkit-details-marker {
   display: none;
 }
 
-.sw-details summary::after {
-  content: "+";
-  float: right;
-  font-weight: 600;
-  color: var(--sw-muted, #526376);
+.selah-summary::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 250ms ease;
+  flex-shrink: 0;
 }
 
-.sw-details[open] summary::after {
-  content: "-";
+.selah-details[open] .selah-summary::before {
+  transform: rotate(45deg);
 }
 
-.sw-details-content {
-  margin-top: 8px;
-  display: grid;
-  gap: 10px;
+.selah-light .selah-summary {
+  color: #8a7a5e;
 }
 
-.sw-text {
-  margin: 0;
-  color: var(--sw-text, #152432);
-  line-height: 1.6;
-  font-family: Georgia, "Times New Roman", serif;
+.selah-light .selah-summary:hover {
+  color: #6b5d42;
 }
 
-.sw-field {
-  display: grid;
-  gap: 6px;
+.selah-dark .selah-summary {
+  color: #b0a080;
 }
 
-.sw-field label {
-  color: var(--sw-muted, #526376);
-  font-weight: 600;
-  font-size: 13px;
+.selah-dark .selah-summary:hover {
+  color: #d0c0a0;
 }
 
-.sw-field textarea {
-  min-height: 72px;
-  padding: 9px 10px;
-  border: 1px solid var(--sw-panel-border, rgba(16, 32, 48, 0.12));
-  border-radius: 8px;
-  resize: vertical;
-  font-family: inherit;
-  font-size: 14px;
-  color: var(--sw-text, #152432);
-  background: rgba(255, 255, 255, 0.45);
-  transition: border-color 180ms ease, box-shadow 180ms ease;
-}
-
-.sw-field textarea:focus {
-  outline: none;
-  border-color: var(--sw-accent, #2e6f99);
-  box-shadow: 0 0 0 2px rgba(46, 111, 153, 0.18);
-}
-
-.sw-actions {
+.selah-details-body {
+  margin-top: 16px;
   display: flex;
-  gap: 10px;
-  align-items: center;
-  margin-top: 4px;
+  flex-direction: column;
+  gap: 16px;
+  animation: selahFadeIn 300ms ease;
 }
 
-.sw-btn {
-  border: 1px solid var(--sw-panel-border, rgba(16, 32, 48, 0.12));
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.45);
-  color: var(--sw-text, #152432);
-  padding: 8px 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 180ms ease, border-color 180ms ease;
+.selah-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
-.sw-btn:hover {
-  border-color: var(--sw-accent, #2e6f99);
-  background: rgba(255, 255, 255, 0.7);
+.selah-section-label {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
 }
 
-.sw-status {
-  color: var(--sw-muted, #526376);
-  font-size: 13px;
-  font-weight: 500;
+.selah-light .selah-section-label {
+  color: #a09070;
+}
+
+.selah-dark .selah-section-label {
+  color: #907e60;
+}
+
+.selah-section-text {
+  margin: 0;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.selah-light .selah-section-text {
+  color: #4a3f30;
+  opacity: 0.85;
+}
+
+.selah-dark .selah-section-text {
+  color: #c8c0a8;
+  opacity: 0.85;
 }
 
 @media (max-width: 860px) {
-  .sw-replacement {
-    margin: 8px;
-    border-radius: 12px;
+  .selah-overlay {
+    margin: 16px 10px;
+    border-radius: 16px;
   }
+  .selah-content {
+    padding: 24px 22px 20px;
+  }
+  .selah-verse-text {
+    font-size: 19px;
+  }
+}
 
-  .sw-verse {
-    font-size: 18px;
+@media (max-width: 480px) {
+  .selah-content {
+    padding: 18px 16px 16px;
+  }
+  .selah-verse-text {
+    font-size: 17px;
+    line-height: 1.55;
   }
 }

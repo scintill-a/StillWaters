@@ -3,41 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Still Waters</title>
+    <title>Selah</title>
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <main class="panel">
-      <header class="top">
-        <h1 class="brand">Still Waters</h1>
-        <p class="sub">Pause your feed. Keep your focus on what matters.</p>
+    <main class="panel" role="main">
+      <!-- Header -->
+      <header class="header">
+        <h1 class="brand">Selah</h1>
+        <p class="tagline">Pause & Reflect</p>
       </header>
 
-      <section class="card">
-        <div class="row">
-          <div>
-            <p class="row-title">Facebook Feed</p>
-            <p class="row-meta">Hide home feed and show devotional panel</p>
-          </div>
-          <label class="switch" aria-label="Toggle Facebook feed replacement">
-            <input type="checkbox" data-site="facebook" />
-            <span class="slider"></span>
-          </label>
-        </div>
+      <!-- Today's Verse -->
+      <section class="verse-card" id="verse-card" aria-label="Today's verse">
+        <p class="verse-text" id="verse-text">Loading…</p>
+        <p class="verse-ref" id="verse-ref"></p>
+      </section>
 
-        <div class="row">
-          <div>
-            <p class="row-title">Bible Version</p>
-            <p class="row-meta">Applies after Facebook refresh</p>
+      <!-- Settings -->
+      <section class="settings-card" aria-label="Settings">
+        <div class="setting-row">
+          <div class="setting-info">
+            <p class="setting-title">Facebook Feed</p>
+            <p class="setting-desc">Replace home feed with Scripture</p>
           </div>
-          <select id="bible-version" aria-label="Bible version">
-            <option value="esv">ESV</option>
-            <option value="niv">NIV</option>
-          </select>
+          <label class="toggle" aria-label="Toggle Facebook feed replacement">
+            <input type="checkbox" id="toggle-facebook" data-site="facebook" />
+            <span class="toggle-track">
+              <span class="toggle-knob"></span>
+            </span>
+          </label>
         </div>
       </section>
 
+      <footer class="footer">
+        <p class="footer-version" id="version-label"></p>
+      </footer>
     </main>
+
+    <script src="../shared/config.js"></script>
+    <script src="../shared/storage.js"></script>
+    <script src="../shared/devotional-engine.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

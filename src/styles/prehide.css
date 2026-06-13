@@ -1,0 +1,37 @@
+/**
+ * Selah — Prehide Rules
+ *
+ * These CSS-only rules are injected at document_start (before the page renders)
+ * to prevent the "flash of feed" that occurs when the feed DOM loads before
+ * JavaScript can hide it.
+ *
+ * IMPORTANT: This stylesheet is loaded as a content_script CSS file, which
+ * means Chrome injects it before the page's own stylesheets load. This
+ * guarantees the feed is never visible — not even for a single frame.
+ *
+ * Rules are carefully scoped to hide ONLY feed containers, not the entire
+ * page. Navigation, sidebar, chat, and header remain fully visible.
+ */
+
+/* Facebook feed containers — hide before JS runs */
+[role="feed"],
+div[data-pagelet="MainFeed"],
+div[data-pagelet="StreamingBrowseFeed"] {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: none !important;
+}
+
+/*
+ * When Selah is disabled (or on non-home pages), the content script adds
+ * this class to <html> to reveal the feed. This selector has higher
+ * specificity than the above rules.
+ */
+html.selah-feed-visible [role="feed"],
+html.selah-feed-visible div[data-pagelet="MainFeed"],
+html.selah-feed-visible div[data-pagelet="StreamingBrowseFeed"] {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}

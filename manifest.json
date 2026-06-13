@@ -1,21 +1,35 @@
 {
   "manifest_version": 3,
-  "name": "Still Waters",
-  "version": "1.0.0",
-  "description": "Replace social media feeds with Scripture, devotional reflection, and prayer.",
+  "name": "Selah",
+  "version": "2.1.0",
+  "description": "Pause your feed. Reflect on Scripture. Selah replaces social media distractions with daily KJV devotionals and prayer.",
   "permissions": ["storage"],
   "host_permissions": [
     "*://*.facebook.com/*",
     "*://facebook.com/*"
   ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
   "background": {
     "service_worker": "src/service-worker/background.js"
   },
   "content_scripts": [
     {
       "matches": ["*://*.facebook.com/*", "*://facebook.com/*"],
-      "js": ["src/content-scripts/common.js", "src/content-scripts/facebook.js"],
-      "css": ["src/styles/overlay.css"],
+      "css": [
+        "src/styles/prehide.css",
+        "src/styles/overlay.css"
+      ],
+      "js": [
+        "src/shared/config.js",
+        "src/shared/storage.js",
+        "src/shared/devotional-engine.js",
+        "src/content-scripts/common.js",
+        "src/content-scripts/facebook.js"
+      ],
       "run_at": "document_start"
     }
   ],
@@ -26,7 +40,11 @@
     }
   ],
   "action": {
-    "default_title": "Still Waters",
-    "default_popup": "src/popup/popup.html"
+    "default_title": "Selah",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png"
+    }
   }
 }
